@@ -1,0 +1,123 @@
+/* Add.css */
+
+.add-container {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: #09111e;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  font-family: Arial, sans-serif;
+}
+
+.add-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #ffffff;
+}
+
+.add-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.add-container label {
+  font-weight: bold;
+  margin-bottom: 5px;
+  color: #ffffff;
+}
+
+.add-container input[type="text"],
+.add-container textarea,
+.add-container select {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #e4dfdf;
+  font-size: 14px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.add-container textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.add-container button {
+  padding: 10px 15px;
+  background-color: #51cf66;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.add-container button:hover {
+  background-color: #42b25f;
+}
+
+.message {
+  margin-top: 10px;
+  color: green;
+  font-weight: bold;
+  text-align: center;
+}
+
+.no-blogs {
+  text-align: center;
+  color: #666;
+  margin-top: 15px;
+}
+
+.blog-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+.blog-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #ddd;
+  padding: 10px 0;
+}
+
+.blog-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.blog-thumb {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.category-label {
+  background-color: #ffb74d;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 12px;
+  margin-left: 5px;
+}
+
+.blog-item button {
+  padding: 5px 10px;
+  background-color: #ff6b6b;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.blog-item button:hover {
+  background-color: #e65555;
+}

@@ -1,0 +1,62 @@
+/* Header.css */
+
+.nav-bar {
+  /* Fixed positioning */
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000; /* ensures it stays on top of other content */
+ 
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 12px 24px;
+  border-radius: 12px;
+
+  /* Dark + Glassmorphic effect */
+  background: rgba(20, 20, 20, 0.6); /* semi-transparent dark */
+  backdrop-filter: blur(12px); /* frosted glass blur */
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+
+  /* Glow + shadow */
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6);
+}
+
+/* Add this to your body or main content to prevent overlap */
+body {
+  padding-top: 80px; /* adjust based on your navbar height */
+}
+
+.nav-bar a {
+  color: #e0e0e0; /* soft light text */
+  text-decoration: none;
+  font-weight: 500;
+  padding: 8px 16px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.nav-bar a:hover {
+  background: rgba(255, 255, 255, 0.1); /* subtle hover glass */
+  color: #ffffff;
+  box-shadow: 0 0 8px rgba(255, 255, 255, 0.3);
+}
+
+.nav-bar button {
+  background: rgba(255, 255, 255, 0.08);
+  color: #ff6b6b; /* logout accent color */
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.nav-bar button:hover {
+  background: rgba(255, 255, 255, 0.15);
+  color: #ff4c4c;
+  box-shadow: 0 0 10px rgba(255, 100, 100, 0.4);
+}

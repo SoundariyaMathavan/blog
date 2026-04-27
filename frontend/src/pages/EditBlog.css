@@ -1,0 +1,91 @@
+/* Edit Blog Page Container */
+.edit-blog-container {
+  max-width: 700px;
+  margin: 2rem auto;
+  background: #040220;
+  border-radius: 10px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.edit-blog-container:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Edit Page Header */
+.edit-blog-container h2 {
+  text-align: center;
+  color: #feffff;
+  margin-bottom: 1rem;
+}
+
+/* Form fields */
+.edit-blog-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.edit-blog-container label {
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 5px;
+}
+
+.edit-blog-container input,
+.edit-blog-container textarea,
+.edit-blog-container select {
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+.edit-blog-container input:focus,
+.edit-blog-container textarea:focus,
+.edit-blog-container select:focus {
+  border-color: #ffffff;
+  box-shadow: 0 0 4px rgba(233, 233, 233, 0.3);
+}
+
+/* Image preview */
+.image-preview {
+  width: 100%;
+  max-height: 250px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-top: 10px;
+  border: 1px solid #ddd;
+}
+
+/* Submit button */
+.edit-blog-container button[type="submit"] {
+  background-color: #ffffff;
+  color: #080633;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.edit-blog-container button[type="submit"]:hover {
+  background-color: #7d8fa0;
+  transform: scale(1.02);
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .edit-blog-container {
+    padding: 1.5rem;
+  }
+}
